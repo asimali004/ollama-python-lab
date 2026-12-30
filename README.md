@@ -4,7 +4,11 @@
 
 **Local model client contracts · grounded answers · safe streaming**
 
-[Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/ollama.html) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/ollama-python-local-ai-engineering) · [Open notebook](./ollama-python-local-ai-engineering.ipynb) · [Practical project](#practical-project) · [All 13 workshops](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/ollama-python-local-ai-engineering) · [Open notebook](./ollama-python-local-ai-engineering.ipynb) · [Practical project](#practical-project) · [All 13 workshops](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![Ollama Python SDK API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/ollama.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/ollama.html)** — expand branches, search sections and inspect the learning tree.
 
 </div>
 
